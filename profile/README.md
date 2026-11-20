@@ -60,6 +60,7 @@ If you want to set your game as priced, please, don't do it here, since we are u
 > If you want to re-upload some games from here, if credited - feel free to do it, BUT! Please, even with credit, do NOT re-upload those following games:
 - Ultimate Cross Adventure
 - Touhou 95: Mushroom Kingdom
+- Big Money: PS3 Edition
 
 ## Abandoned projects
 > [!NOTE]
