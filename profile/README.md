@@ -28,7 +28,8 @@ Alternatively, you can contact me directly with adding the game. [Please refer h
 ## PS3
 * Baldi's Basics for PS3 [(Source Code)](https://github.com/AcidPS3-Project/Baldi-PS3)
 * DoodleBob: PS3 Port [(Source Code)](https://github.com/AcidPS3-Project/DoodleBob-PS3)
-* PS3Sweeper+
+* PS3Sweeper+ [(Source Code)](https://github.com/AcidPS3-Project/PS3SweeperPlus)
+* Orange Roulette: PS3 Edition [(Source Code)](https://github.com/AcidPS3-Project/Orange4PS3)
 * (NON-ORG) Sonic 1/2: Forever/Absolute [(Decompilation Project)](https://github.com/DropSonic0/TeamForever-v4-1.3)
 * (NON-ORG) Touhou Koumakyou [(Decompilation Project)](https://github.com/DropSonic0/th06)
 * (NON-ORG) Friday Night Station 3
@@ -43,7 +44,6 @@ Also We do NOT own any game we make a port/edition of. Every original game is ma
 
 # Coming soon
 * Five Nights at Freddy's: PS3 Edition (MAY BE VAPOR-WARE DUE TO LACK OF MOTIVATION)
-* Orange Roulette: PS3 Edition
 * PB95-PS3 [(Source Code)](https://github.com/AcidPS3-Project/PB95-PS3) (MAY BE RE-WRITTEN)
 * Geometry Dash: PS3 Edition (MAY BE VAPOR-WARE DUE TO LACK OF MOTIVATION)
 * (NON-ORG) Raise the Koishi: Re-Coded (Currently not on PS3)
