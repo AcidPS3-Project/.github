@@ -26,10 +26,9 @@ Alternatively, you can contact me directly with adding the game. [Please refer h
 # Games List
 
 ## PS3
-* Baldi's Basics for PS3 [(Source Code)](https://github.com/AcidPS3-Project/Baldi-PS3)
-* DoodleBob: PS3 Port [(Source Code)](https://github.com/AcidPS3-Project/DoodleBob-PS3)
 * PS3Sweeper+ [(Source Code)](https://github.com/AcidPS3-Project/PS3SweeperPlus)
 * Orange Roulette: PS3 Edition [(Source Code)](https://github.com/AcidPS3-Project/Orange4PS3)
+* DoodleBob: PS3 Port [(Source Code)](https://github.com/AcidPS3-Project/DoodleBob-PS3)
 * (NON-ORG) Sonic 1/2: Forever/Absolute [(Decompilation Project)](https://github.com/DropSonic0/TeamForever-v4-1.3)
 * (NON-ORG) Touhou Koumakyou [(Decompilation Project)](https://github.com/DropSonic0/th06)
 * (NON-ORG) Friday Night Station 3
@@ -64,6 +63,7 @@ If you want to set your game as priced, please, don't do it here, since we are u
 ## Abandoned projects
 > [!NOTE]
 > Please do not ask us to bring those projects back. You can try continuing those projects by yourselves.
+* Baldi's Basics for PS3 [(Source Code)](https://github.com/AcidPS3-Project/Baldi-PS3)
 * Minesweeper Plus: PS3 Edition [(Source Code)](https://github.com/AcidPS3-Project/MinesweeperPlusPS3)
 * Friday Night Funkin: GMCell Engine [(Source Code)](https://github.com/AcidPS3-Project/FNFPS3Engine.gmx)
 * Baldi's Basics (Legacy version)  [(Source Code)](https://github.com/AcidPS3-Project/BaldisBasics-PS3)
