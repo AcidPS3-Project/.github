@@ -39,7 +39,8 @@ Alternatively, you can contact me directly with adding the game. [Please refer h
 Fan-made Sonic & Touhou 06 ports for PS3 are done by DropSonic0, here is the [permission](https://github.com/user-attachments/assets/6d67ee86-caf7-4efb-8cd6-7da011b90a74) to distribute on this service.\
 For Sonic Mania you really need to have the original game, as it is a decompilation of Sonic Mania. Tutorial may be found [here](https://github.com/DropSonic0/Sonic-Mania-Decompilation#support-the-official-release-of-sonic-mania-plus).\
 FNS3, SuperHexagon and SuperSandbox were made by Chromatics Team [(as always, here is the permission)](https://github.com/user-attachments/assets/2109880e-272e-4f7f-ada7-f69780ec1dfd).\
-Also We do NOT own any game we make a port/edition of. Every original game is made by their respective owners.
+Click the Flowery made by Xx_unfanrandomdesonic_xX [(permission is here)](https://github.com/user-attachments/assets/ee7a8e00-dcf1-41d5-aa56-6717257af608).\
+We do NOT own any game we make a port/edition of. Every original game is made by their respective owners.
 
 # Coming soon
 * Five Nights at Freddy's: PS3 Edition (MAY BE VAPOR-WARE DUE TO LACK OF MOTIVATION)
