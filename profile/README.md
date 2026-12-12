@@ -46,7 +46,6 @@ We do NOT own any game we make a port/edition of. Every original game is made by
 * Five Nights at Freddy's: PS3 Edition (MAY BE VAPOR-WARE DUE TO LACK OF MOTIVATION)
 * PB95-PS3 [(Source Code)](https://github.com/AcidPS3-Project/PB95-PS3) (MAY BE RE-WRITTEN)
 * Geometry Dash: PS3 Edition (MAY BE VAPOR-WARE DUE TO LACK OF MOTIVATION)
-* (NON-ORG) Raise the Koishi: Re-Coded (Currently not on PS3)
 * (NON-ORG) Ultimate Cross Adventure (Coming soon)
 * Something more, that I cannot announce yet.
 
